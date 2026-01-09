@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ValueKare FAMS Admin Panel</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    .sidebar {
+      background-color: #0072C6;
+      color: #fff;
+      padding: 20px;
+      width: 200px;
+      height: 100vh;
+      float: left;
+    }
+    .sidebar h2 {
+      margin-top: 0;
+    }
+    .sidebar ul {
+      list-style-type: none;
+      padding: 0;
+    }
+    .sidebar li {
+      margin-bottom: 10px;
+    }
+    .sidebar li a {
+      color: #fff;
+      text-decoration: none;
+    }
+    .main-content {
+      margin-left: 220px;
+      padding: 20px;
+    }
+    .main-content h1 {
+      margin-top: 0;
+    }
+    .permissions-matrix {
+      width: 100%;
+    }
+    .permissions-matrix .row {
+      display: flex;
+      align-items: center;
+      padding: 10px 0;
+      border-bottom: 1px solid #ddd;
+    }
+    .permissions-matrix .row:last-child {
+      border-bottom: none;
+    }
+    .permissions-matrix .row > div {
+      flex: 1;
+    }
+    .permissions-matrix .row .form-check {
+      display: flex;
+      justify-content: center;
+    }
+    .actions {
+      text-align: right;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="sidebar">
+    <h2>Super Administrator</h2>
+    <ul>
+      <li><a href="#">Dashboard</a></li>
+      <li><a href="#">User Management</a></li>
+      <li><a href="#">Audit Users</a></li>
+      <li><a href="#">User Rights</a></li>
+      <li><a href="#">Entity Setup</a></li>
+      <li><a href="#">Asset Management</a></li>
+      <li><a href="#">Audit Management</a></li>
+      <li><a href="#">Reports</a></li>
+      <li><a href="#">Settings</a></li>
+      <li><a href="#">Logout</a></li>
+    </ul>
+  </div>
+  <div class="main-content">
+    <h1>User Rights Management</h1>
+    <p>Configure role-based permissions and access control</p>
+    <h2>Select Role to Configure</h2>
+    <p>Choose a role to view and modify its permissions</p>
+    <div class="role-selection">
+      <div class="role">
+        <h3>superadmin</h3>
+        <p>Platform Super Administrator with full system access</p>
+      </div>
+      <div class="role">
+        <h3>system</h3>
+        <p>system</p>
+      </div>
+    </div>
+    <h2>Permissions Matrix</h2>
+    <div class="permissions-matrix">
+      <div class="row">
+        <div>View Assets</div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" checked>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" checked>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" checked>
+        </div>
+      </div>
+      <div class="row">
+        <div>Add Assets</div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" checked>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" checked>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" checked>
+        </div>
+      </div>
+      <div class="row">
+        <div>Edit Assets</div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" checked>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" checked>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" checked>
+        </div>
+      </div>
+      <div class="row">
+        <div>Transfer Assets</div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" checked>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" checked>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" checked>
+        </div>
+      </div>
+      <div class="row">
+        <div>Request Scrap</div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" checked>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" checked>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" checked>
+        </div>
+      </div>
+      <div class="row">
+        <div>Approve Scrap</div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" checked>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" checked>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" checked>
+        </div>
+      </div>
+      <div class="row">
+        <div>Initiate Audit</div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" checked>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" checked>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox">
+        </div>
+      </div>
+    </div>
+    <div class="actions">
+      <button class="reset-btn">Reset</button>
+      <button class="save-btn">Save Changes</button>
+    </div>
+  </div>
+</body>
+</html>
